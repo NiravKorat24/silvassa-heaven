@@ -1,4 +1,5 @@
-# Silvassa Heaven
+# Silvassa Heaven 
+by Silvassa group
 
 Interactive 3D project site. Static files, no build step: open `index.html` through any web server.
 
